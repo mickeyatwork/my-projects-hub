@@ -19,14 +19,14 @@ const About = () => {
       
       
       <p style={{ lineHeight: '1.6', fontSize: '1.1rem', color: 'var(--text-main)' }}>
-        I am a developer with a strong foundation in backend architecture and database management. 
+        I am a developer with a strong foundation in backend architecture and database management.
         My core expertise lies in <strong>Java</strong> and <strong>SQL</strong>, where I focus on building 
         robust, data-driven applications.
       </p>
       
       <p style={{ lineHeight: '1.6', fontSize: '1.1rem', color: 'var(--text-main)' }}>
         Recently, I have been expanding my frontend capabilities, transitioning into modern frameworks like 
-        <strong>React</strong>. I believe in owning the code from database to deployment, dealing with everything 
+        <strong> React</strong>. I believe in owning the code from database to deployment, dealing with everything
         from <strong>APIs</strong> to <strong>Hosting & Deployment</strong>.
       </p>
 
